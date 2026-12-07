@@ -1,14 +1,30 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: usb-tethering
-Source: http://github.com/furilabs/usb-tethering
+Source: https://github.com/furilabs/usb-tethering
 
 Files: *
 Copyright: 2016-2017, Michaël Serpieri <mickybart@pygoscelis.org>
            2020-2023, Droidian Project <info@droidian.org>
            2023-2025, Bardia Moshiri <bardia@furilabs.com>
+License: WTFPL
 
 Files: debian/*
 Copyright: 2017 JBBgameich <jbb.mail@gmx.de>
            2020-2023, Droidian Project <info@droidian.org>
            2023-2025, Bardia Moshiri <bardia@furilabs.com>
 License: WTFPL
+
+License: WTFPL
+            DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
+                    Version 2, December 2004
+ .
+ Copyright (C) 2004 Sam Hocevar <sam@hocevar.net>
+ .
+ Everyone is permitted to copy and distribute verbatim or modified
+ copies of this license document, and changing it is allowed as long
+ as the name is changed.
+ .
+            DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
+   TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
+ .
+  0. You just DO WHAT THE FUCK YOU WANT TO.
